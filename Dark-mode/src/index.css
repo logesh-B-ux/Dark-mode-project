@@ -1,0 +1,21 @@
+
+.dark{
+    background: #121212;;
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+
+}
+.light{
+    background-color:white;
+    color: black;
+    min-height: 100vh;
+    text-align: center;
+}
+button{
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: blue;
+    color: white;
+}
